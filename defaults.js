@@ -12,17 +12,17 @@ const STORAGE_KEYS = {
 };
 
 const AVAILABLE_IMAGES = [
-  { label: 'Eksterior Greenhouse Utama', path: 'images/hero-greenhouse.jpg' },
-  { label: 'Sistem Hidroponik NFT', path: 'images/hydroponic-system.jpg' },
-  { label: 'Panel Kontrol & Tandon Nutrisi', path: 'images/facility-control.jpg' },
-  { label: 'Struktur Sebelum Rekonstruksi', path: 'images/innovation-before.jpg' },
-  { label: 'Struktur Setelah Rekonstruksi', path: 'images/innovation-after.jpg' },
-  { label: 'Selada Hijau (Romaine & Butterhead)', path: 'images/plant-lettuce.jpg' },
-  { label: 'Sweet Basil & Herbal', path: 'images/plant-basil.jpg' },
-  { label: 'Placeholder Greenhouse', path: 'images/placeholder-greenhouse.svg' },
-  { label: 'Placeholder Fasilitas', path: 'images/placeholder-facility.svg' },
-  { label: 'Placeholder Inovasi', path: 'images/placeholder-innovation.svg' },
-  { label: 'Placeholder Tanaman', path: 'images/placeholder-plant.svg' }
+  { label: 'Eksterior Greenhouse Utama', path: 'hero-greenhouse.jpg' },
+  { label: 'Sistem Hidroponik NFT', path: 'hydroponic-system.jpg' },
+  { label: 'Panel Kontrol & Tandon Nutrisi', path: 'facility-control.jpg' },
+  { label: 'Struktur Sebelum Rekonstruksi', path: 'innovation-before.jpg' },
+  { label: 'Struktur Setelah Rekonstruksi', path: 'innovation-after.jpg' },
+  { label: 'Selada Hijau (Romaine & Butterhead)', path: 'plant-lettuce.jpg' },
+  { label: 'Sweet Basil & Herbal', path: 'plant-basil.jpg' },
+  { label: 'Placeholder Greenhouse', path: 'placeholder-greenhouse.svg' },
+  { label: 'Placeholder Fasilitas', path: 'placeholder-facility.svg' },
+  { label: 'Placeholder Inovasi', path: 'placeholder-innovation.svg' },
+  { label: 'Placeholder Tanaman', path: 'placeholder-plant.svg' }
 ];
 
 function getDefaultSiteConfig() {
@@ -50,14 +50,14 @@ function getDefaultSiteConfig() {
       highlight: 'Growing the Future',
       titleSuffix: 'Through Greenhouse Innovation',
       description: 'Greenhouse modern tempat pertanian berpadu dengan inovasi. Temukan bagaimana Plantera House memadukan lingkungan tumbuh terkendali dengan rekonstruksi inovatif untuk membudidayakan tanaman berkualitas.',
-      image: 'images/hero-greenhouse.jpg',
+      image: 'hero-greenhouse.jpg',
       primaryCtaLabel: 'Explore Our Greenhouse',
       secondaryCtaLabel: 'Discover Our Innovation'
     },
     welcome: {
       title: 'Welcome to Plantera House',
       description: 'Plantera House adalah greenhouse modern yang memadukan praktik pertanian, lingkungan tumbuh terkendali, dan inovasi teknis. Kami berfokus pada pengembangan dan penyempurnaan fasilitas greenhouse melalui rekonstruksi terencana serta sistem budidaya yang terukur.',
-      image: 'images/hydroponic-system.jpg',
+      image: 'hydroponic-system.jpg',
       features: [
         { icon: '🌿', title: 'Modern Greenhouse', description: 'Lingkungan budidaya terstruktur yang dirancang untuk menjaga kestabilan pertumbuhan tanaman.' },
         { icon: '💡', title: 'Innovation-Driven', description: 'Rekonstruksi dan pengembangan fasilitas yang didorong oleh solusi praktis dan perbaikan berkelanjutan.' },
@@ -68,7 +68,7 @@ function getDefaultSiteConfig() {
       status: 'PUBLISHED',
       introTitle: 'About Plantera House',
       introText: 'Kenali Plantera House lebih dekat—mulai dari latar belakang, fokus kegiatan, hingga arah pengembangan greenhouse dan budidaya tanaman.',
-      mainPhoto: 'images/hero-greenhouse.jpg',
+      mainPhoto: 'hero-greenhouse.jpg',
       storyTitle: 'Our Story',
       backgroundStory: 'Plantera House berawal dari gagasan untuk menghadirkan ruang budidaya tanaman yang lebih teratur, bersih, dan adaptif terhadap perubahan cuaca. Sejak tahun 2022, Plantera House menjalankan kegiatan yang berfokus pada budidaya tanaman hortikultura berbasis lingkungan terkendali dan pengujian sistem tanam hidroponik.\n\nDalam perkembangannya, Plantera House melakukan pembenahan menyeluruh pada infrastruktur serta tata kelola ruang tanam. Salah satu bagian pengembangan tersebut adalah proyek rekonstruksi struktur atap, sistem ventilasi, dan jalur irigasi greenhouse guna mengatasi suhu berlebih serta meningkatkan efisiensi sirkulasi air.\n\nSaat ini, Plantera House berfokus pada optimalisasi budidaya tanaman di dalam greenhouse modern dan terus mengembangkan pendekatan inovasi teknis untuk mendukung ketahanan dan kualitas hasil tanam secara berkelanjutan.',
       storyMeta: {
@@ -77,9 +77,9 @@ function getDefaultSiteConfig() {
         founders: 'Tim Pengembang Plantera House'
       },
       storyPhotos: [
-        { src: 'images/innovation-before.jpg', caption: 'Dokumentasi kondisi awal greenhouse sebelum rekonstruksi' },
-        { src: 'images/innovation-after.jpg', caption: 'Perkembangan struktur greenhouse pasca rekonstruksi' },
-        { src: 'images/hydroponic-system.jpg', caption: 'Kondisi ruang budidaya Plantera House saat ini' }
+        { src: 'innovation-before.jpg', caption: 'Dokumentasi kondisi awal greenhouse sebelum rekonstruksi' },
+        { src: 'innovation-after.jpg', caption: 'Perkembangan struktur greenhouse pasca rekonstruksi' },
+        { src: 'hydroponic-system.jpg', caption: 'Kondisi ruang budidaya Plantera House saat ini' }
       ],
       profileTitle: 'Who We Are',
       whoWeAre: 'Unit usaha dan pusat budidaya hortikultura berbasis greenhouse modern yang berorientasi pada inovasi.',
@@ -99,11 +99,11 @@ function getDefaultSiteConfig() {
       ]
     },
     milestones: [
-      { id: 1, phase: 'Establishment', year: '2022', title: 'Pendirian & Pemulaian Kegiatan', description: 'Inisiasi Plantera House dan pembangunan unit greenhouse tahap awal untuk uji coba budidaya tanaman hortikultura.', isPlan: false, photo: 'images/innovation-before.jpg' },
-      { id: 2, phase: 'Greenhouse Development', year: '2023', title: 'Pengembangan Sistem Tanam', description: 'Penerapan instalasi hidroponik dasar, penataan meja tanam, serta pengorganisasian zona budidaya dan pengairan.', isPlan: false, photo: 'images/hydroponic-system.jpg' },
-      { id: 3, phase: 'Reconstruction', year: '2024', title: 'Rekonstruksi Struktur & Ventilasi', description: 'Pembaruan rangka atap, pemasangan plastik UV dan insect net, serta penataan ulang sirkulasi udara dan saluran nutrisi.', isPlan: false, photo: 'images/innovation-after.jpg' },
-      { id: 4, phase: 'Innovation Development', year: '2025', title: 'Pengembangan Inovasi Lingkungan', description: 'Integrasi panel kontrol pengairan, sistem monitoring suhu-kelembapan harian, dan optimalisasi efisiensi air tertutup.', isPlan: false, photo: 'images/facility-control.jpg' },
-      { id: 5, phase: 'Future Development', year: '2026–2027 (Rencana)', title: 'Rencana Pengembangan Lanjutan', description: 'Rencana perluasan zona tanaman varietas baru serta penyempurnaan pencatatan data iklim mikro secara otomatis.', isPlan: true, photo: 'images/hero-greenhouse.jpg' }
+      { id: 1, phase: 'Establishment', year: '2022', title: 'Pendirian & Pemulaian Kegiatan', description: 'Inisiasi Plantera House dan pembangunan unit greenhouse tahap awal untuk uji coba budidaya tanaman hortikultura.', isPlan: false, photo: 'innovation-before.jpg' },
+      { id: 2, phase: 'Greenhouse Development', year: '2023', title: 'Pengembangan Sistem Tanam', description: 'Penerapan instalasi hidroponik dasar, penataan meja tanam, serta pengorganisasian zona budidaya dan pengairan.', isPlan: false, photo: 'hydroponic-system.jpg' },
+      { id: 3, phase: 'Reconstruction', year: '2024', title: 'Rekonstruksi Struktur & Ventilasi', description: 'Pembaruan rangka atap, pemasangan plastik UV dan insect net, serta penataan ulang sirkulasi udara dan saluran nutrisi.', isPlan: false, photo: 'innovation-after.jpg' },
+      { id: 4, phase: 'Innovation Development', year: '2025', title: 'Pengembangan Inovasi Lingkungan', description: 'Integrasi panel kontrol pengairan, sistem monitoring suhu-kelembapan harian, dan optimalisasi efisiensi air tertutup.', isPlan: false, photo: 'facility-control.jpg' },
+      { id: 5, phase: 'Future Development', year: '2026–2027 (Rencana)', title: 'Rencana Pengembangan Lanjutan', description: 'Rencana perluasan zona tanaman varietas baru serta penyempurnaan pencatatan data iklim mikro secara otomatis.', isPlan: true, photo: 'hero-greenhouse.jpg' }
     ],
     highlights: [
       { id: 1, icon: '🌿', title: 'Modern Greenhouse', description: 'Struktur greenhouse yang dirancang rapi dengan pelindung UV dan jaring anti-serangga untuk menjaga kebersihan area tanam.' },
@@ -123,11 +123,11 @@ function getDefaultGreenhouse() {
     overview: {
       title: 'Our Greenhouse',
       intro: 'Greenhouse Plantera House menjadi lingkungan untuk kegiatan budidaya tanaman dan pengembangan sistem pendukungnya. Halaman ini memperkenalkan gambaran greenhouse, fasilitas, sistem hidroponik, dan kondisi lingkungan berdasarkan informasi aktual.',
-      mainPhoto: 'images/hero-greenhouse.jpg',
+      mainPhoto: 'hero-greenhouse.jpg',
       photos: [
-        { src: 'images/hero-greenhouse.jpg', caption: 'Tampak luar greenhouse Plantera House' },
-        { src: 'images/hydroponic-system.jpg', caption: 'Tampak dalam area budidaya dan jalur hidroponik' },
-        { src: 'images/innovation-after.jpg', caption: 'Struktur atap galvanis dan ventilasi puncak' }
+        { src: 'hero-greenhouse.jpg', caption: 'Tampak luar greenhouse Plantera House' },
+        { src: 'hydroponic-system.jpg', caption: 'Tampak dalam area budidaya dan jalur hidroponik' },
+        { src: 'innovation-after.jpg', caption: 'Struktur atap galvanis dan ventilasi puncak' }
       ],
       location: 'Jawa Barat, Indonesia (Area Budidaya Plantera House)',
       type: 'Greenhouse Rangka Galvanis Atap Polikarbonat/UV & Insect Net',
@@ -151,7 +151,7 @@ function getDefaultGreenhouse() {
         category: 'Area Budidaya',
         name: 'Zona Budidaya Hidroponik & Meja Tanam',
         locationInGreenhouse: 'Area Utama Bagian Tengah Greenhouse',
-        photo: 'images/hydroponic-system.jpg',
+        photo: 'hydroponic-system.jpg',
         shortDescription: 'Area utama tempat penempatan instalasi meja tanam hidroponik dan bedeng budidaya sayuran daun serta herbal.',
         functionDetail: 'Menjadi pusat pertumbuhan tanaman dari fase pindah tanam hingga masa panen dalam lingkungan yang bersih dan tertata.',
         usageDetail: 'Meja tanam disusun sejajar dengan jalur akses selebar 1 meter agar memudahkan inspeksi harian, penyulaman, serta pembersihan saluran.',
@@ -165,7 +165,7 @@ function getDefaultGreenhouse() {
         category: 'Instalasi Air & Nutrisi',
         name: 'Stasiun Tandon Air & Pencampuran Nutrisi',
         locationInGreenhouse: 'Sisi Barat Zona Utilitas',
-        photo: 'images/facility-control.jpg',
+        photo: 'facility-control.jpg',
         shortDescription: 'Unit penyimpanan air baku, pencampuran larutan nutrisi, dan distribusi aliran ke seluruh jalur tanam.',
         functionDetail: 'Menyediakan pasokan air bersih dan larutan nutrisi terukur yang disirkulasikan secara berkala ke jalur hidroponik.',
         usageDetail: 'Air baku disaring melalui filter sedimen sebelum masuk ke tandon nutrisi. Tim mengecek nilai EC/PPM dan pH secara rutin sebelum pompa mengalirkan larutan ke meja tanam.',
@@ -179,7 +179,7 @@ function getDefaultGreenhouse() {
         category: 'Panel Kontrol',
         name: 'Panel Kontrol Irigasi & Pemantauan Lingkungan',
         locationInGreenhouse: 'Ruang Utilitas Pintu Masuk',
-        photo: 'images/innovation-after.jpg',
+        photo: 'innovation-after.jpg',
         shortDescription: 'Pusat pengaturan jadwal pompa irigasi, bukaan ventilasi atap, serta pembacaan sensor kondisi ruang.',
         functionDetail: 'Mengatur waktu nyala-mati pompa nutrisi, sistem ventilasi atap, dan menampilkan indikator suhu serta kelembapan ruang.',
         usageDetail: 'Operator memeriksa panel setiap pagi dan sore, menyesuaikan jadwal irigasi serta ventilasi sesuai fase pertumbuhan tanaman dan kondisi cuaca luar.',
@@ -193,7 +193,7 @@ function getDefaultGreenhouse() {
         category: 'Area Penyimpanan & Persiapan',
         name: 'Area Penyemaian & Penyimpanan Peralatan',
         locationInGreenhouse: 'Sisi Timur Dekat Zona Akses',
-        photo: 'images/hero-greenhouse.jpg',
+        photo: 'hero-greenhouse.jpg',
         shortDescription: 'Ruang khusus untuk penyemaian benih awal, penyimpanan media tanam, serta perlengkapan perawatan harian.',
         functionDetail: 'Menjaga bahan baku semai (rockwool, benih, tray) tetap kering dan higienis sebelum dipindahkan ke jalur hidroponik utama.',
         usageDetail: 'Bibit disemai di rak khusus berpeneduh selama 10–14 hari hingga perakaran kuat sebelum pindah tanam ke zona budidaya.',
@@ -216,8 +216,8 @@ function getDefaultGreenhouse() {
         'Mempermudah pemeliharaan harian, pembersihan saluran, dan panen'
       ],
       photos: [
-        { src: 'images/hydroponic-system.jpg', caption: 'Jalur tanam hidroponik NFT di Plantera House' },
-        { src: 'images/facility-control.jpg', caption: 'Unit tandon nutrisi, manifold, dan kontrol aliran air' }
+        { src: 'hydroponic-system.jpg', caption: 'Jalur tanam hidroponik NFT di Plantera House' },
+        { src: 'facility-control.jpg', caption: 'Unit tandon nutrisi, manifold, dan kontrol aliran air' }
       ]
     },
     conditions: [
@@ -241,12 +241,12 @@ function getDefaultInnovations() {
         category: 'Greenhouse Structure',
         shortDescription: 'Pembaruan rangka baja galvanis, atap polikarbonat UV, serta sistem ventilasi atas untuk mengatasi penumpukan panas dan kebocoran pada struktur lama.',
         fullDescription: '<h3>Latar Belakang & Tujuan</h3><p>Pada struktur greenhouse awal, rangka konvensional dan naungan lama mengalami pelapukan serta tidak memiliki jalur pembuangan udara panas yang memadai. Kondisi ini menyebabkan suhu di dalam ruang tanam meningkat tajam pada siang hari dan memengaruhi keseragaman pertumbuhan tanaman.</p><h3>Konsep & Cara Kerja Rekonstruksi</h3><p>Rekonstruksi dilakukan dengan mengganti rangka utama menggunakan baja galvanis anti-karat berdesain atap tinggi yang dilengkapi bukaan ventilasi atas bermotor/mekanis. Dinding samping dipasangi <em>insect screen</em> rapat sehingga udara segar dapat masuk dari samping dan udara panas terdorong keluar melalui celah atap.</p><h3>Bagian Greenhouse yang Diubah</h3><ul><li>Rangka utama dan kuda-kuda atap di seluruh zona budidaya</li><li>Penutup atap dari material lama ke panel polikarbonat/plastik UV ketebalan standar pertanian</li><li>Pemasangan jaring serangga menyeluruh pada perimeter dinding samping</li></ul>',
-        mainPhoto: 'images/innovation-after.jpg',
+        mainPhoto: 'innovation-after.jpg',
         additionalPhotos: [
-          { src: 'images/innovation-before.jpg', caption: 'Kondisi sebelum rekonstruksi — struktur lama dan peneduh tidak merata' },
-          { src: 'images/innovation-after.jpg', caption: 'Kondisi setelah rekonstruksi — rangka galvanis baru dan ventilasi atap' },
-          { src: 'images/hydroponic-system.jpg', caption: 'Hasil akhir tata ruang budidaya pasca rekonstruksi' },
-          { src: 'images/hero-greenhouse.jpg', caption: 'Tampak eksterior greenhouse setelah selesai direkonstruksi' }
+          { src: 'innovation-before.jpg', caption: 'Kondisi sebelum rekonstruksi — struktur lama dan peneduh tidak merata' },
+          { src: 'innovation-after.jpg', caption: 'Kondisi setelah rekonstruksi — rangka galvanis baru dan ventilasi atap' },
+          { src: 'hydroponic-system.jpg', caption: 'Hasil akhir tata ruang budidaya pasca rekonstruksi' },
+          { src: 'hero-greenhouse.jpg', caption: 'Tampak eksterior greenhouse setelah selesai direkonstruksi' }
         ],
         challenge: {
           previousCondition: 'Greenhouse menggunakan rangka sederhana dengan jarak atap rendah dan penutup yang mulai mengalami kerusakan akibat cuaca.',
@@ -260,7 +260,7 @@ function getDefaultInnovations() {
           howImplemented: 'Pembongkaran bertahap atap lama, pemasangan pondasi serta rangka galvanis baru, instalasi panel atap UV, lalu penutupan perimeter dengan insect screen.',
           affectedArea: 'Seluruh bangunan utama greenhouse zona budidaya (area ± 400 m²).',
           howItWorks: 'Udara luar masuk melalui dinding berjaring, menyerap panas ruang tanam, lalu naik dan keluar secara kontinu melalui bukaan ventilasi puncak atap.',
-          photos: ['images/innovation-after.jpg']
+          photos: ['innovation-after.jpg']
         },
         benefits: [
           { icon: '🌬️', text: 'Sirkulasi udara lebih lancar berkat jalur konveksi panas di puncak atap' },
@@ -279,18 +279,18 @@ function getDefaultInnovations() {
         },
         beforeAfter: {
           enabled: true,
-          beforePhoto: 'images/innovation-before.jpg',
-          afterPhoto: 'images/innovation-after.jpg',
+          beforePhoto: 'innovation-before.jpg',
+          afterPhoto: 'innovation-after.jpg',
           description: 'Perbandingan visual menunjukkan perubahan signifikan dari struktur rangka lama yang rendah dan mulai berkarat menjadi struktur baja galvanis kokoh dengan pencahayaan merata dan ventilasi puncak.'
         },
         timeline: {
           enabled: true,
           steps: [
-            { phase: 'Problem', title: 'Identifikasi Masalah Struktur Lama', date: 'Awal 2024', description: 'Audit kondisi atap bocor, akumulasi panas siang hari, dan keterbatasan perlindungan hama.', photo: 'images/innovation-before.jpg' },
+            { phase: 'Problem', title: 'Identifikasi Masalah Struktur Lama', date: 'Awal 2024', description: 'Audit kondisi atap bocor, akumulasi panas siang hari, dan keterbatasan perlindungan hama.', photo: 'innovation-before.jpg' },
             { phase: 'Design', title: 'Perancangan Desain Ventilasi Atap', date: 'Pertengahan 2024', description: 'Penyusunan desain rangka galvanis dengan bukaan ventilasi atas dan perhitungan aliran udara silang.', photo: '' },
             { phase: 'Reconstruction', title: 'Proses Rekonstruksi Rangka', date: 'Pertengahan 2024', description: 'Pembongkaran atap lama, pemasangan kolom serta rangka atap baru di zona utama.', photo: '' },
-            { phase: 'Implementation', title: 'Pemasangan Atap UV & Insect Net', date: 'Akhir 2024', description: 'Instalasi lapisan penutup UV, klem pengunci, dan penutupan dinding samping dengan jaring serangga.', photo: 'images/innovation-after.jpg' },
-            { phase: 'Result', title: 'Greenhouse Siap Beroperasi Optimal', date: 'Akhir 2024', description: 'Zona budidaya kembali beroperasi dengan lingkungan ruang yang lebih sejuk, terang, dan bersih.', photo: 'images/hero-greenhouse.jpg' }
+            { phase: 'Implementation', title: 'Pemasangan Atap UV & Insect Net', date: 'Akhir 2024', description: 'Instalasi lapisan penutup UV, klem pengunci, dan penutupan dinding samping dengan jaring serangga.', photo: 'innovation-after.jpg' },
+            { phase: 'Result', title: 'Greenhouse Siap Beroperasi Optimal', date: 'Akhir 2024', description: 'Zona budidaya kembali beroperasi dengan lingkungan ruang yang lebih sejuk, terang, dan bersih.', photo: 'hero-greenhouse.jpg' }
           ]
         },
         additionalInfo: 'Seluruh proses rekonstruksi didokumentasikan secara internal untuk menjadi acuan perawatan jangka panjang Plantera House.',
@@ -304,10 +304,10 @@ function getDefaultInnovations() {
         category: 'Hydroponic System',
         shortDescription: 'Penataan ulang meja tanam NFT dengan sistem resirkulasi tertutup dan filtrasi ganda untuk efisiensi air serta kestabilan suplai nutrisi tanaman daun.',
         fullDescription: '<h3>Konsep Sistem Resirkulasi</h3><p>Sistem hidroponik di Plantera House dirancang agar larutan nutrisi yang telah melewati perakaran tanaman di setiap jalur gully tidak terbuang, melainkan ditampung kembali pada pipa pengumpul dan dialirkan menuju tandon utama melalui saringan.</p><h3>Optimalisasi Aliran & Kebersihan</h3><p>Kemiringan meja tanam diatur seragam agar aliran larutan nutrisi tipis (<em>nutrient film</em>) tidak menggenang dan kadar oksigen terlarut tetap terjaga sepanjang saluran tanam.</p>',
-        mainPhoto: 'images/hydroponic-system.jpg',
+        mainPhoto: 'hydroponic-system.jpg',
         additionalPhotos: [
-          { src: 'images/hydroponic-system.jpg', caption: 'Jalur tanam NFT dengan jarak tanam rapi dan bersih' },
-          { src: 'images/facility-control.jpg', caption: 'Panel dan sistem pendukung tandon sirkulasi' }
+          { src: 'hydroponic-system.jpg', caption: 'Jalur tanam NFT dengan jarak tanam rapi dan bersih' },
+          { src: 'facility-control.jpg', caption: 'Panel dan sistem pendukung tandon sirkulasi' }
         ],
         challenge: {
           previousCondition: 'Jalur pengairan sebelumnya masih terpisah-pisah per meja tanpa sistem penyaringan terpadu pada aliran balik.',
@@ -321,7 +321,7 @@ function getDefaultInnovations() {
           howImplemented: 'Penyetelan kemiringan rangka meja tanam, pemasangan gully food-grade berpenutup rapat, serta integrasi manifold dan filter.',
           affectedArea: 'Zona Budidaya Sayuran Daun di bagian tengah greenhouse.',
           howItWorks: 'Pompa mendorong larutan nutrisi melalui filter menuju pipa distribusi bagian hulu tiap gully, mengalir tipis melewati akar, lalu kembali ke tandon.',
-          photos: ['images/hydroponic-system.jpg']
+          photos: ['hydroponic-system.jpg']
         },
         benefits: [
           { icon: '💧', text: 'Penggunaan air lebih hemat karena larutan disirkulasikan kembali dalam jalur tertutup' },
@@ -343,7 +343,7 @@ function getDefaultInnovations() {
           steps: [
             { phase: 'Problem', title: 'Evaluasi Ketidakmerataan Aliran', date: '2024', description: 'Ditemukan penyumbatan partikel halus pada jalur distribusi meja lama.', photo: '' },
             { phase: 'Design', title: 'Desain Ulang Manifold & Kemiringan', date: '2024', description: 'Penentuan titik pembagi aliran dan penambahan unit filter inline.', photo: '' },
-            { phase: 'Implementation', title: 'Pemasangan Gully & Sistem Balik', date: '2025', description: 'Instalasi NFT baru pada meja utama zona budidaya.', photo: 'images/hydroponic-system.jpg' },
+            { phase: 'Implementation', title: 'Pemasangan Gully & Sistem Balik', date: '2025', description: 'Instalasi NFT baru pada meja utama zona budidaya.', photo: 'hydroponic-system.jpg' },
             { phase: 'Result', title: 'Aliran Stabil & Efisien', date: '2025', description: 'Sirkulasi berjalan konsisten mendukung pertumbuhan sayuran daun harian.', photo: '' }
           ]
         },
@@ -358,10 +358,10 @@ function getDefaultInnovations() {
         category: 'Environmental Control',
         shortDescription: 'Sentralisasi kontrol timer pengairan, manifold nutrisi, dan alat ukur lingkungan dalam satu panel operasional guna mempermudah pemantauan harian greenhouse.',
         fullDescription: '<h3>Mengapa Kontrol Terpusat Diperlukan</h3><p>Sebelumnya, pengoperasian pompa pengairan dan pemeriksaan kondisi ruang dilakukan secara terpisah di beberapa titik. Dengan sentralisasi ke satu panel operasional, tim budidaya dapat mengontrol jadwal irigasi serta memantau parameter lingkungan secara jauh lebih cepat dan teratur.</p><h3>Integrasi Operasional</h3><p>Panel menggabungkan sistem pewaktu otomatis untuk sirkulasi hidroponik dan dosing pompa dengan proteksi kelistrikan khusus area lembap.</p>',
-        mainPhoto: 'images/facility-control.jpg',
+        mainPhoto: 'facility-control.jpg',
         additionalPhotos: [
-          { src: 'images/facility-control.jpg', caption: 'Panel kontrol irigasi, manifold, dan pemantauan lingkungan' },
-          { src: 'images/hydroponic-system.jpg', caption: 'Area budidaya yang terhubung dengan sistem kontrol' }
+          { src: 'facility-control.jpg', caption: 'Panel kontrol irigasi, manifold, dan pemantauan lingkungan' },
+          { src: 'hydroponic-system.jpg', caption: 'Area budidaya yang terhubung dengan sistem kontrol' }
         ],
         challenge: {
           previousCondition: 'Pengoperasian pompa dan pengecekan kelistrikan tersebar di beberapa titik tanpa penjadwalan terpusat.',
@@ -375,7 +375,7 @@ function getDefaultInnovations() {
           howImplemented: 'Penarikan jalur kabel tertutup melalui konduit rapi menuju kabinet kontrol utama dan manifold baja/PVC di ruang utilitas.',
           affectedArea: 'Ruang Utilitas & seluruh jalur distribusi irigasi greenhouse.',
           howItWorks: 'Panel mengatur pompa sesuai jadwal yang ditetapkan, manometer memantau tekanan pipa, dan sensor menampilkan suhu serta kelembapan harian.',
-          photos: ['images/facility-control.jpg']
+          photos: ['facility-control.jpg']
         },
         benefits: [
           { icon: '⏱️', text: 'Jadwal pengairan lebih konsisten tanpa bergantung sepenuhnya pada sakelar manual' },
@@ -409,10 +409,10 @@ function getDefaultPlants() {
         name: 'Selada Hijau (Romaine & Butterhead)',
         scientificName: 'Lactuca sativa',
         shortDescription: 'Sayuran daun bertekstur renyah dan segar yang dibudidayakan secara bersih pada saluran hidroponik NFT Plantera House.',
-        mainPhoto: 'images/plant-lettuce.jpg',
+        mainPhoto: 'plant-lettuce.jpg',
         additionalPhotos: [
-          { src: 'images/plant-lettuce.jpg', caption: 'Pertumbuhan selada Romaine dan Butterhead pada jalur hidroponik' },
-          { src: 'images/hydroponic-system.jpg', caption: 'Sistem saluran NFT tempat budidaya selada' }
+          { src: 'plant-lettuce.jpg', caption: 'Pertumbuhan selada Romaine dan Butterhead pada jalur hidroponik' },
+          { src: 'hydroponic-system.jpg', caption: 'Sistem saluran NFT tempat budidaya selada' }
         ],
         description: 'Selada hijau varietas Romaine dan Butterhead merupakan tanaman daun utama yang dibudidayakan di Plantera House. Tumbuh di dalam lingkungan greenhouse yang terlindung dari hujan deras dan serangga, daun selada berkembang bersih dengan warna hijau segar dan tekstur renyah.',
         growingInformation: 'Sistem / Metode Budidaya: Hidroponik NFT (Nutrient Film Technique) sirkulasi tertutup.\nMedia Tanam: Rockwool pada tahap semai sebelum dipindahkan ke netpot saluran NFT.\nKebutuhan Lingkungan: Pencahayaan merata dengan sirkulasi udara baik agar daun tidak mengalami tip-burn.\nKarakteristik Pertumbuhan: Membentuk roset daun bertahap dengan perakaran putih bersih di dalam aliran tipis larutan nutrisi.\nCatatan Perawatan: Pengecekan kestabilan aliran nutrisi, kebersihan gully, serta kontrol hama preventif melalui insect net.',
@@ -433,10 +433,10 @@ function getDefaultPlants() {
         name: 'Sweet Basil & Herbal Aromatik',
         scientificName: 'Ocimum basilicum',
         shortDescription: 'Tanaman herbal aromatik berdaun lebar dan harum yang tumbuh optimal di zona budidaya hidroponik Plantera House.',
-        mainPhoto: 'images/plant-basil.jpg',
+        mainPhoto: 'plant-basil.jpg',
         additionalPhotos: [
-          { src: 'images/plant-basil.jpg', caption: 'Daun Sweet Basil dan herbal segar di jalur hidroponik' },
-          { src: 'images/hydroponic-system.jpg', caption: 'Suasana ruang budidaya tanaman Plantera House' }
+          { src: 'plant-basil.jpg', caption: 'Daun Sweet Basil dan herbal segar di jalur hidroponik' },
+          { src: 'hydroponic-system.jpg', caption: 'Suasana ruang budidaya tanaman Plantera House' }
         ],
         description: 'Sweet Basil bersama tanaman herbal pendamping merupakan komoditas aromatik yang dibudidayakan di Plantera House. Lingkungan greenhouse yang bersih menjadikan helaian daun tumbuh utuh, beraroma kuat, serta bebas dari kotoran tanah maupun gigitan serangga.',
         growingInformation: 'Sistem / Metode Budidaya: Hidroponik sirkulasi tertutup.\nMedia Tanam: Rockwool / media tanam porus bersih.\nKebutuhan Lingkungan: Paparan cahaya merata dan aliran nutrisi seimbang.\nKarakteristik Pertumbuhan: Tumbuh merimbun dengan percabangan aktif ketika dilakukan pemangkasan pucuk secara berkala.\nCatatan Perawatan: Pemangkasan bunga awal agar energi tanaman tetap terfokus pada pertumbuhan daun aromatik.',
@@ -457,10 +457,10 @@ function getDefaultPlants() {
         name: 'Sayuran Daun Hidroponik (Zona Produksi)',
         scientificName: 'Brassica rapa & Lactuca spp.',
         shortDescription: 'Beragam komoditas sayuran daun hijau yang dibudidayakan secara bertahap dan terukur pada meja tanam NFT Plantera House.',
-        mainPhoto: 'images/hydroponic-system.jpg',
+        mainPhoto: 'hydroponic-system.jpg',
         additionalPhotos: [
-          { src: 'images/hydroponic-system.jpg', caption: 'Barisan saluran hidroponik dengan tanaman sayuran daun' },
-          { src: 'images/plant-lettuce.jpg', caption: 'Detail pertumbuhan tanaman daun di meja tanam' }
+          { src: 'hydroponic-system.jpg', caption: 'Barisan saluran hidroponik dengan tanaman sayuran daun' },
+          { src: 'plant-lettuce.jpg', caption: 'Detail pertumbuhan tanaman daun di meja tanam' }
         ],
         description: 'Zona produksi sayuran daun di Plantera House mengelola penanaman bergilir agar proses penyemaian, pindah tanam, pemeliharaan, hingga pemanenan berjalan berkesinambungan dalam kondisi lingkungan greenhouse yang terkendali.',
         growingInformation: 'Sistem / Metode Budidaya: Hidroponik NFT bertahap (rotasi zona semai dan pembesaran).\nMedia Tanam: Rockwool steril.\nKebutuhan Lingkungan: Suplai larutan nutrisi terjaga dan ventilasi ruang optimal.\nKarakteristik Pertumbuhan: Kanopi daun tumbuh seragam di atas saluran gully putih.\nCatatan Perawatan: Penjadwalan pembersihan gully pasca panen dan pemantauan kestabilan aliran air.',

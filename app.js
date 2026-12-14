@@ -23,10 +23,10 @@ async function loadContent() {
   let fetched = { site: null, gh: null, inn: null, plt: null };
   try {
     const [cfg, gh, inn, plt] = await Promise.all([
-      fetch('content/site-config.json').then(r => r.ok ? r.json() : null).catch(() => null),
-      fetch('content/greenhouse.json').then(r => r.ok ? r.json() : null).catch(() => null),
-      fetch('content/innovations.json').then(r => r.ok ? r.json() : null).catch(() => null),
-      fetch('content/plants.json').then(r => r.ok ? r.json() : null).catch(() => null)
+      fetch('site-config.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch('greenhouse.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch('innovations.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch('plants.json').then(r => r.ok ? r.json() : null).catch(() => null)
     ]);
     fetched = { site: cfg, gh, inn, plt };
   } catch (e) {
@@ -200,9 +200,9 @@ function renderHome() {
   // Hero
   const heroBg = document.getElementById('heroImgBg');
   const heroBoxImg = document.getElementById('heroBoxImg');
-  if (heroBg) heroBg.src = hero.image || 'images/hero-greenhouse.jpg';
+  if (heroBg) heroBg.src = hero.image || 'hero-greenhouse.jpg';
   if (heroBoxImg) {
-    heroBoxImg.src = hero.image || 'images/hero-greenhouse.jpg';
+    heroBoxImg.src = hero.image || 'hero-greenhouse.jpg';
     heroBoxImg.alt = 'Greenhouse Plantera House';
   }
   const heroEyebrow = document.getElementById('hero-eyebrow-text');
@@ -216,7 +216,7 @@ function renderHome() {
 
   // Welcome
   const welImg = document.getElementById('welcome-img');
-  if (welImg) { welImg.src = wel.image || 'images/hydroponic-system.jpg'; welImg.alt = wel.title; }
+  if (welImg) { welImg.src = wel.image || 'hydroponic-system.jpg'; welImg.alt = wel.title; }
   const welTitle = document.getElementById('welcome-heading');
   if (welTitle) welTitle.textContent = wel.title;
   const welDesc = document.getElementById('welcome-desc');
@@ -236,7 +236,7 @@ function renderHome() {
 
   // Greenhouse highlight
   const homeGhImg = document.getElementById('home-gh-img');
-  if (homeGhImg) { homeGhImg.src = gh.mainPhoto || 'images/hero-greenhouse.jpg'; homeGhImg.alt = 'Greenhouse Plantera House'; }
+  if (homeGhImg) { homeGhImg.src = gh.mainPhoto || 'hero-greenhouse.jpg'; homeGhImg.alt = 'Greenhouse Plantera House'; }
   const homeGhDesc = document.getElementById('greenhouse-overview-desc');
   if (homeGhDesc) homeGhDesc.textContent = gh.description;
   const homeCharList = document.getElementById('home-char-list');
@@ -319,7 +319,7 @@ function renderAboutUs() {
 
   const mainImg = document.getElementById('about-main-photo');
   if (mainImg) {
-    mainImg.src = a.mainPhoto || 'images/hero-greenhouse.jpg';
+    mainImg.src = a.mainPhoto || 'hero-greenhouse.jpg';
     mainImg.alt = 'Plantera House';
   }
 
@@ -445,7 +445,7 @@ function renderGreenhouse() {
 
   const mainImg = document.getElementById('gh-main-img');
   if (mainImg) {
-    mainImg.src = ov.mainPhoto || 'images/hero-greenhouse.jpg';
+    mainImg.src = ov.mainPhoto || 'hero-greenhouse.jpg';
     mainImg.alt = 'Greenhouse Plantera House';
   }
   const ovDesc = document.getElementById('gh-overview-desc');
@@ -496,7 +496,7 @@ function renderGreenhouse() {
         return `
           <div class="card card-clickable" onclick="openFacilityModalById(${f.id})" role="button" tabindex="0" aria-label="Lihat detail ${esc(f.name)}" onkeypress="if(event.key==='Enter')openFacilityModalById(${f.id})">
             <div class="card-img-wrap">
-              <img src="${esc(f.photo || 'images/placeholder-facility.svg')}" alt="${esc(f.name)}" class="card-img" />
+              <img src="${esc(f.photo || 'placeholder-facility.svg')}" alt="${esc(f.name)}" class="card-img" />
             </div>
             <div class="card-body">
               <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
@@ -576,7 +576,7 @@ function openFacilityModalById(id) {
   const f = (GREENHOUSE.facilities || []).find(x => x.id === id);
   if (!f) return;
   document.getElementById('facility-modal-title').textContent = f.name;
-  document.getElementById('facility-modal-img').src = f.photo || 'images/placeholder-facility.svg';
+  document.getElementById('facility-modal-img').src = f.photo || 'placeholder-facility.svg';
   document.getElementById('facility-modal-img').alt = f.name;
 
   const statusCls = f.status === 'AKTIF' ? 'badge-active' : f.status === 'DALAM PENGEMBANGAN' ? 'badge-dev' : 'badge-inactive';
@@ -647,7 +647,7 @@ function innovationCard(inn) {
   return `
     <div class="card card-clickable" onclick="navigate('/our-innovation','${escAttr(inn.slug)}')" role="button" tabindex="0" aria-label="Pelajari ${esc(inn.name)}" onkeypress="if(event.key==='Enter')navigate('/our-innovation','${escAttr(inn.slug)}')">
       <div class="card-img-wrap">
-        <img src="${esc(inn.mainPhoto || 'images/placeholder-innovation.svg')}" alt="${esc(inn.name)}" class="card-img" />
+        <img src="${esc(inn.mainPhoto || 'placeholder-innovation.svg')}" alt="${esc(inn.name)}" class="card-img" />
       </div>
       <div class="card-body">
         <div style="margin-bottom:8px;"><span class="badge">${esc(inn.category)}</span></div>
@@ -678,7 +678,7 @@ function renderInnovationDetail(slug) {
 
   const allPhotos = buildPhotoObjects(inn.mainPhoto, inn.additionalPhotos, inn.name);
   const mainImg = document.getElementById('inn-detail-main-img');
-  mainImg.src = inn.mainPhoto || 'images/placeholder-innovation.svg';
+  mainImg.src = inn.mainPhoto || 'placeholder-innovation.svg';
   mainImg.alt = inn.name;
   mainImg.onclick = () => openGalleryLightbox(allPhotos, 0);
 
@@ -887,7 +887,7 @@ function plantCard(p) {
   return `
     <div class="card card-clickable" onclick="navigate('/our-plants','${escAttr(p.slug)}')" role="button" tabindex="0" aria-label="Lihat detail ${esc(p.name)}" onkeypress="if(event.key==='Enter')navigate('/our-plants','${escAttr(p.slug)}')">
       <div class="card-img-wrap">
-        <img src="${esc(p.mainPhoto || 'images/placeholder-plant.svg')}" alt="${esc(p.name)}" class="card-img" />
+        <img src="${esc(p.mainPhoto || 'placeholder-plant.svg')}" alt="${esc(p.name)}" class="card-img" />
       </div>
       <div class="card-body">
         <div class="card-title">${esc(p.name)}</div>
@@ -921,7 +921,7 @@ function renderPlantDetail(slug) {
 
   const allPhotos = buildPhotoObjects(p.mainPhoto, p.additionalPhotos, p.name);
   const img = document.getElementById('plant-detail-img');
-  img.src = p.mainPhoto || 'images/placeholder-plant.svg';
+  img.src = p.mainPhoto || 'placeholder-plant.svg';
   img.alt = p.name;
   img.parentElement.onclick = () => openGalleryLightbox(allPhotos, 0);
 

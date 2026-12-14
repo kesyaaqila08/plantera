@@ -69,9 +69,9 @@ function imageInputBlock(inputId, currentValue, labelText) {
     <div class="form-group">
       <label>${esc(labelText)}</label>
       <div class="img-picker-row">
-        <img id="${inputId}-preview" src="${safeVal || 'images/placeholder-greenhouse.svg'}" alt="Preview" class="img-picker-preview" />
+        <img id="${inputId}-preview" src="${safeVal || 'placeholder-greenhouse.svg'}" alt="Preview" class="img-picker-preview" />
         <div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:8px;">
-          <input type="text" id="${inputId}" class="form-control" value="${safeVal}" placeholder="images/nama-foto.jpg atau URL / upload file" oninput="document.getElementById('${inputId}-preview').src=this.value||'images/placeholder-greenhouse.svg'" />
+          <input type="text" id="${inputId}" class="form-control" value="${safeVal}" placeholder="nama-foto.jpg atau URL / upload file" oninput="document.getElementById('${inputId}-preview').src=this.value||'placeholder-greenhouse.svg'" />
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             <select class="form-control" style="max-width:240px;padding:6px 10px;font-size:.82rem;" onchange="if(this.value){document.getElementById('${inputId}').value=this.value;document.getElementById('${inputId}-preview').src=this.value;}">
               <option value="">-- Pilih Foto Tersedia --</option>
@@ -415,7 +415,7 @@ function renderCmsGreenhouse() {
         ${facs.map(f => `
           <div class="cms-item-row">
             <div class="cms-item-info">
-              <img src="${esc(f.photo || 'images/placeholder-facility.svg')}" class="cms-thumb" alt="${esc(f.name)}" />
+              <img src="${esc(f.photo || 'placeholder-facility.svg')}" class="cms-thumb" alt="${esc(f.name)}" />
               <div>
                 <div style="font-weight:700;color:var(--clr-primary-dark);">${esc(f.name)}</div>
                 <div style="font-size:.8rem;color:var(--clr-text-muted);">${esc(f.category || '')} · Status: <strong>${esc(f.status)}</strong> · Publikasi: <strong>${f.published !== false ? 'PUBLISHED' : 'DRAFT'}</strong></div>
@@ -517,7 +517,7 @@ function newFacilityRecord() {
   const id = Date.now();
   GREENHOUSE.facilities.push({
     id, slug: 'fasilitas-' + id, published: true, status: 'AKTIF', category: 'Area Budidaya',
-    name: 'Fasilitas Baru', locationInGreenhouse: '', photo: 'images/hero-greenhouse.jpg',
+    name: 'Fasilitas Baru', locationInGreenhouse: '', photo: 'hero-greenhouse.jpg',
     shortDescription: 'Ringkasan fasilitas...', functionDetail: '', usageDetail: '', detailedDescription: ''
   });
   editingFacilityId = id;
@@ -623,7 +623,7 @@ function renderCmsInnovations() {
       ${items.map((inn, idx) => `
         <div class="cms-item-row">
           <div class="cms-item-info">
-            <img src="${esc(inn.mainPhoto || 'images/placeholder-innovation.svg')}" class="cms-thumb" alt="${esc(inn.name)}" />
+            <img src="${esc(inn.mainPhoto || 'placeholder-innovation.svg')}" class="cms-thumb" alt="${esc(inn.name)}" />
             <div>
               <div style="font-weight:700;color:var(--clr-primary-dark);">${esc(inn.name)}</div>
               <div style="font-size:.8rem;color:var(--clr-text-muted);">
@@ -921,7 +921,7 @@ function newInnovationRecord() {
     category: INNOVATIONS.categories[0] || 'Greenhouse Structure',
     shortDescription: 'Ringkasan masalah yang ditangani dan solusi yang diterapkan.',
     fullDescription: '<p>Jelaskan latar belakang, konsep, cara kerja, dan bagian greenhouse yang diubah.</p>',
-    mainPhoto: 'images/innovation-after.jpg', additionalPhotos: [],
+    mainPhoto: 'innovation-after.jpg', additionalPhotos: [],
     challenge: { previousCondition: '', identifiedProblem: '', limitations: '', reasonForImprovement: '' },
     solution: { whatItIs: '', whySelected: '', howImplemented: '', affectedArea: '', howItWorks: '', photos: [] },
     benefits: [], technicalInfo: { enabled: false, fields: [] },
@@ -960,7 +960,7 @@ function reorderInnovation(id, dir) {
   refreshAllViews();
   renderCmsWorkspace();
 }
-function addInnGalleryPhoto() { syncInnovationFromDom(); const inn = INNOVATIONS.innovations.find(i => i.id === editingInnovationId); inn.additionalPhotos.push({ src: 'images/hero-greenhouse.jpg', caption: '' }); renderCmsWorkspace(); }
+function addInnGalleryPhoto() { syncInnovationFromDom(); const inn = INNOVATIONS.innovations.find(i => i.id === editingInnovationId); inn.additionalPhotos.push({ src: 'hero-greenhouse.jpg', caption: '' }); renderCmsWorkspace(); }
 function removeInnGalleryPhoto(idx) { syncInnovationFromDom(); const inn = INNOVATIONS.innovations.find(i => i.id === editingInnovationId); inn.additionalPhotos.splice(idx, 1); renderCmsWorkspace(); }
 function addInnBenefit() { syncInnovationFromDom(); const inn = INNOVATIONS.innovations.find(i => i.id === editingInnovationId); inn.benefits.push({ icon: '✅', text: '' }); renderCmsWorkspace(); }
 function removeInnBenefit(idx) { syncInnovationFromDom(); const inn = INNOVATIONS.innovations.find(i => i.id === editingInnovationId); inn.benefits.splice(idx, 1); renderCmsWorkspace(); }
@@ -1008,7 +1008,7 @@ function renderCmsPlants() {
       ${items.map((p, idx) => `
         <div class="cms-item-row">
           <div class="cms-item-info">
-            <img src="${esc(p.mainPhoto || 'images/placeholder-plant.svg')}" class="cms-thumb" alt="${esc(p.name)}" />
+            <img src="${esc(p.mainPhoto || 'placeholder-plant.svg')}" class="cms-thumb" alt="${esc(p.name)}" />
             <div>
               <div style="font-weight:700;color:var(--clr-primary-dark);">${esc(p.name)}</div>
               <div style="font-size:.8rem;color:var(--clr-text-muted);">
@@ -1130,7 +1130,7 @@ function newPlantRecord() {
   const maxOrder = Math.max(0, ...PLANTS.plants.map(p => p.order || 0));
   PLANTS.plants.push({
     id, slug: 'tanaman-baru-' + id, published: true, name: 'Tanaman Baru', scientificName: '',
-    shortDescription: 'Deskripsi singkat tanaman.', mainPhoto: 'images/plant-lettuce.jpg',
+    shortDescription: 'Deskripsi singkat tanaman.', mainPhoto: 'plant-lettuce.jpg',
     additionalPhotos: [], description: 'Deskripsi lengkap tanaman...', growingInformation: '',
     environmentalRequirements: { temperature: '', humidity: '', lighting: '', growingEnvironment: '', generalCharacteristics: '' },
     additionalInfo: '', order: maxOrder + 1
@@ -1158,7 +1158,7 @@ function reorderPlant(id, dir) {
   refreshAllViews();
   renderCmsWorkspace();
 }
-function addPlantPhoto() { syncPlantFromDom(); const p = PLANTS.plants.find(x => x.id === editingPlantId); p.additionalPhotos.push({ src: 'images/plant-lettuce.jpg', caption: '' }); renderCmsWorkspace(); }
+function addPlantPhoto() { syncPlantFromDom(); const p = PLANTS.plants.find(x => x.id === editingPlantId); p.additionalPhotos.push({ src: 'plant-lettuce.jpg', caption: '' }); renderCmsWorkspace(); }
 function removePlantPhoto(idx) { syncPlantFromDom(); const p = PLANTS.plants.find(x => x.id === editingPlantId); p.additionalPhotos.splice(idx, 1); renderCmsWorkspace(); }
 function savePlantRecord() {
   syncPlantFromDom();

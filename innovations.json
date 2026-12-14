@@ -20,12 +20,12 @@
       "category": "Greenhouse Structure",
       "shortDescription": "Pembaruan rangka baja galvanis, atap polikarbonat UV, serta sistem ventilasi atas untuk mengatasi penumpukan panas dan kebocoran pada struktur lama.",
       "fullDescription": "<h3>Latar Belakang & Tujuan</h3><p>Pada struktur greenhouse awal, rangka konvensional dan naungan lama mengalami pelapukan serta tidak memiliki jalur pembuangan udara panas yang memadai. Kondisi ini menyebabkan suhu di dalam ruang tanam meningkat tajam pada siang hari dan memengaruhi keseragaman pertumbuhan tanaman.</p><h3>Konsep & Cara Kerja Rekonstruksi</h3><p>Rekonstruksi dilakukan dengan mengganti rangka utama menggunakan baja galvanis anti-karat berdesain atap tinggi yang dilengkapi bukaan ventilasi atas bermotor/mekanis. Dinding samping dipasangi <em>insect screen</em> rapat sehingga udara segar dapat masuk dari samping dan udara panas terdorong keluar melalui celah atap.</p><h3>Bagian Greenhouse yang Diubah</h3><ul><li>Rangka utama dan kuda-kuda atap di seluruh zona budidaya</li><li>Penutup atap dari material lama ke panel polikarbonat/plastik UV ketebalan standar pertanian</li><li>Pemasangan jaring serangga menyeluruh pada perimeter dinding samping</li></ul>",
-      "mainPhoto": "images/innovation-after.jpg",
+      "mainPhoto": "innovation-after.jpg",
       "additionalPhotos": [
-        { "src": "images/innovation-before.jpg", "caption": "Kondisi sebelum rekonstruksi — struktur lama dan peneduh tidak merata" },
-        { "src": "images/innovation-after.jpg", "caption": "Kondisi setelah rekonstruksi — rangka galvanis baru dan ventilasi atap" },
-        { "src": "images/hydroponic-system.jpg", "caption": "Hasil akhir tata ruang budidaya pasca rekonstruksi" },
-        { "src": "images/hero-greenhouse.jpg", "caption": "Tampak eksterior greenhouse setelah selesai direkonstruksi" }
+        { "src": "innovation-before.jpg", "caption": "Kondisi sebelum rekonstruksi — struktur lama dan peneduh tidak merata" },
+        { "src": "innovation-after.jpg", "caption": "Kondisi setelah rekonstruksi — rangka galvanis baru dan ventilasi atap" },
+        { "src": "hydroponic-system.jpg", "caption": "Hasil akhir tata ruang budidaya pasca rekonstruksi" },
+        { "src": "hero-greenhouse.jpg", "caption": "Tampak eksterior greenhouse setelah selesai direkonstruksi" }
       ],
       "challenge": {
         "previousCondition": "Greenhouse menggunakan rangka sederhana dengan jarak atap rendah dan penutup yang mulai mengalami kerusakan akibat cuaca.",
@@ -39,7 +39,7 @@
         "howImplemented": "Pembongkaran bertahap atap lama, pemasangan pondasi serta rangka galvanis baru, instalasi panel atap UV, lalu penutupan perimeter dengan insect screen.",
         "affectedArea": "Seluruh bangunan utama greenhouse zona budidaya (area ± 400 m²).",
         "howItWorks": "Udara luar masuk melalui dinding berjaring, menyerap panas ruang tanam, lalu naik dan keluar secara kontinu melalui bukaan ventilasi puncak atap.",
-        "photos": ["images/innovation-after.jpg"]
+        "photos": ["innovation-after.jpg"]
       },
       "benefits": [
         { "icon": "🌬️", "text": "Sirkulasi udara lebih lancar berkat jalur konveksi panas di puncak atap" },
@@ -58,18 +58,18 @@
       },
       "beforeAfter": {
         "enabled": true,
-        "beforePhoto": "images/innovation-before.jpg",
-        "afterPhoto": "images/innovation-after.jpg",
+        "beforePhoto": "innovation-before.jpg",
+        "afterPhoto": "innovation-after.jpg",
         "description": "Perbandingan visual menunjukkan perubahan signifikan dari struktur rangka lama yang rendah dan mulai berkarat menjadi struktur baja galvanis kokoh dengan pencahayaan merata dan ventilasi puncak."
       },
       "timeline": {
         "enabled": true,
         "steps": [
-          { "phase": "Problem", "title": "Identifikasi Masalah Struktur Lama", "date": "Awal 2024", "description": "Audit kondisi atap bocor, akumulasi panas siang hari, dan keterbatasan perlindungan hama.", "photo": "images/innovation-before.jpg" },
+          { "phase": "Problem", "title": "Identifikasi Masalah Struktur Lama", "date": "Awal 2024", "description": "Audit kondisi atap bocor, akumulasi panas siang hari, dan keterbatasan perlindungan hama.", "photo": "innovation-before.jpg" },
           { "phase": "Design", "title": "Perancangan Desain Ventilasi Atap", "date": "Pertengahan 2024", "description": "Penyusunan desain rangka galvanis dengan bukaan ventilasi atas dan perhitungan aliran udara silang.", "photo": "" },
           { "phase": "Reconstruction", "title": "Proses Rekonstruksi Rangka", "date": "Pertengahan 2024", "description": "Pembongkaran atap lama, pemasangan kolom serta rangka atap baru di zona utama.", "photo": "" },
-          { "phase": "Implementation", "title": "Pemasangan Atap UV & Insect Net", "date": "Akhir 2024", "description": "Instalasi lapisan penutup UV, klem pengunci, dan penutupan dinding samping dengan jaring serangga.", "photo": "images/innovation-after.jpg" },
-          { "phase": "Result", "title": "Greenhouse Siap Beroperasi Optimal", "date": "Akhir 2024", "description": "Zona budidaya kembali beroperasi dengan lingkungan ruang yang lebih sejuk, terang, dan bersih.", "photo": "images/hero-greenhouse.jpg" }
+          { "phase": "Implementation", "title": "Pemasangan Atap UV & Insect Net", "date": "Akhir 2024", "description": "Instalasi lapisan penutup UV, klem pengunci, dan penutupan dinding samping dengan jaring serangga.", "photo": "innovation-after.jpg" },
+          { "phase": "Result", "title": "Greenhouse Siap Beroperasi Optimal", "date": "Akhir 2024", "description": "Zona budidaya kembali beroperasi dengan lingkungan ruang yang lebih sejuk, terang, dan bersih.", "photo": "hero-greenhouse.jpg" }
         ]
       },
       "additionalInfo": "Seluruh proses rekonstruksi didokumentasikan secara internal untuk menjadi acuan perawatan jangka panjang Plantera House.",
@@ -83,10 +83,10 @@
       "category": "Hydroponic System",
       "shortDescription": "Penataan ulang meja tanam NFT dengan sistem resirkulasi tertutup dan filtrasi ganda untuk efisiensi air serta kestabilan suplai nutrisi tanaman daun.",
       "fullDescription": "<h3>Konsep Sistem Resirkulasi</h3><p>Sistem hidroponik di Plantera House dirancang agar larutan nutrisi yang telah melewati perakaran tanaman di setiap jalur gully tidak terbuang, melainkan ditampung kembali pada pipa pengumpul dan dialirkan menuju tandon utama melalui saringan.</p><h3>Optimalisasi Aliran & Kebersihan</h3><p>Kemiringan meja tanam diatur seragam agar aliran larutan nutrisi tipis (<em>nutrient film</em>) tidak menggenang dan kadar oksigen terlarut tetap terjaga sepanjang saluran tanam.</p>",
-      "mainPhoto": "images/hydroponic-system.jpg",
+      "mainPhoto": "hydroponic-system.jpg",
       "additionalPhotos": [
-        { "src": "images/hydroponic-system.jpg", "caption": "Jalur tanam NFT dengan jarak tanam rapi dan bersih" },
-        { "src": "images/facility-control.jpg", "caption": "Panel dan sistem pendukung tandon sirkulasi" }
+        { "src": "hydroponic-system.jpg", "caption": "Jalur tanam NFT dengan jarak tanam rapi dan bersih" },
+        { "src": "facility-control.jpg", "caption": "Panel dan sistem pendukung tandon sirkulasi" }
       ],
       "challenge": {
         "previousCondition": "Jalur pengairan sebelumnya masih terpisah-pisah per meja tanpa sistem penyaringan terpadu pada aliran balik.",
@@ -100,7 +100,7 @@
         "howImplemented": "Penyetelan kemiringan rangka meja tanam, pemasangan gully food-grade berpenutup rapat, serta integrasi manifold dan filter.",
         "affectedArea": "Zona Budidaya Sayuran Daun di bagian tengah greenhouse.",
         "howItWorks": "Pompa mendorong larutan nutrisi melalui filter menuju pipa distribusi bagian hulu tiap gully, mengalir tipis melewati akar, lalu kembali ke tandon.",
-        "photos": ["images/hydroponic-system.jpg"]
+        "photos": ["hydroponic-system.jpg"]
       },
       "benefits": [
         { "icon": "💧", "text": "Penggunaan air lebih hemat karena larutan disirkulasikan kembali dalam jalur tertutup" },
@@ -126,7 +126,7 @@
         "steps": [
           { "phase": "Problem", "title": "Evaluasi Ketidakmerataan Aliran", "date": "2024", "description": "Ditemukan penyumbatan partikel halus pada jalur distribusi meja lama.", "photo": "" },
           { "phase": "Design", "title": "Desain Ulang Manifold & Kemiringan", "date": "2024", "description": "Penentuan titik pembagi aliran dan penambahan unit filter inline.", "photo": "" },
-          { "phase": "Implementation", "title": "Pemasangan Gully & Sistem Balik", "date": "2025", "description": "Instalasi instalasi NFT baru pada meja utama zona budidaya.", "photo": "images/hydroponic-system.jpg" },
+          { "phase": "Implementation", "title": "Pemasangan Gully & Sistem Balik", "date": "2025", "description": "Instalasi instalasi NFT baru pada meja utama zona budidaya.", "photo": "hydroponic-system.jpg" },
           { "phase": "Result", "title": "Aliran Stabil & Efisien", "date": "2025", "description": "Sirkulasi berjalan konsisten mendukung pertumbuhan sayuran daun harian.", "photo": "" }
         ]
       },
@@ -141,10 +141,10 @@
       "category": "Environmental Control",
       "shortDescription": "Sentralisasi kontrol timer pengairan, manifold nutrisi, dan alat ukur lingkungan dalam satu panel operasional guna mempermudah pemantauan harian greenhouse.",
       "fullDescription": "<h3>Mengapa Kontrol Terpusat Diperlukan</h3><p>Sebelumnya, pengoperasian pompa pengairan dan pemeriksaan kondisi ruang dilakukan secara terpisah di beberapa titik. Dengan sentralisasi ke satu panel operasional, tim budidaya dapat mengontrol jadwal irigasi serta memantau parameter lingkungan secara jauh lebih cepat dan teratur.</p><h3>Integrasi Operasional</h3><p>Panel menggabungkan sistem pewaktu otomatis untuk sirkulasi hidroponik dan dosing pompa dengan proteksi kelistrikan khusus area lembap.</p>",
-      "mainPhoto": "images/facility-control.jpg",
+      "mainPhoto": "facility-control.jpg",
       "additionalPhotos": [
-        { "src": "images/facility-control.jpg", "caption": "Panel kontrol irigasi, manifold, dan pemantauan lingkungan" },
-        { "src": "images/hydroponic-system.jpg", "caption": "Area budidaya yang terhubung dengan sistem kontrol" }
+        { "src": "facility-control.jpg", "caption": "Panel kontrol irigasi, manifold, dan pemantauan lingkungan" },
+        { "src": "hydroponic-system.jpg", "caption": "Area budidaya yang terhubung dengan sistem kontrol" }
       ],
       "challenge": {
         "previousCondition": "Pengoperasian pompa dan pengecekan kelistrikan tersebar di beberapa titik tanpa penjadwalan terpusat.",
@@ -158,7 +158,7 @@
         "howImplemented": "Penarikan jalur kabel tertutup melalui konduit rapi menuju kabinet kontrol utama dan manifold baja/PVC di ruang utilitas.",
         "affectedArea": "Ruang Utilitas & seluruh jalur distribusi irigasi greenhouse.",
         "howItWorks": "Panel mengatur pompa sesuai jadwal yang ditetapkan, manometer memantau tekanan pipa, dan sensor menampilkan suhu serta kelembapan harian.",
-        "photos": ["images/facility-control.jpg"]
+        "photos": ["facility-control.jpg"]
       },
       "benefits": [
         { "icon": "⏱️", "text": "Jadwal pengairan lebih konsisten tanpa bergantung sepenuhnya pada sakelar manual" },

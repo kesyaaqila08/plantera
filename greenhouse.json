@@ -3,11 +3,11 @@
   "overview": {
     "title": "Our Greenhouse",
     "intro": "Greenhouse Plantera House menjadi lingkungan untuk kegiatan budidaya tanaman dan pengembangan sistem pendukungnya. Halaman ini memperkenalkan gambaran greenhouse, fasilitas, sistem hidroponik, dan kondisi lingkungan berdasarkan informasi aktual.",
-    "mainPhoto": "images/hero-greenhouse.jpg",
+    "mainPhoto": "hero-greenhouse.jpg",
     "photos": [
-      { "src": "images/hero-greenhouse.jpg", "caption": "Tampak luar greenhouse Plantera House" },
-      { "src": "images/hydroponic-system.jpg", "caption": "Tampak dalam area budidaya dan jalur hidroponik" },
-      { "src": "images/innovation-after.jpg", "caption": "Struktur atap galvanis dan ventilasi puncak" }
+      { "src": "hero-greenhouse.jpg", "caption": "Tampak luar greenhouse Plantera House" },
+      { "src": "hydroponic-system.jpg", "caption": "Tampak dalam area budidaya dan jalur hidroponik" },
+      { "src": "innovation-after.jpg", "caption": "Struktur atap galvanis dan ventilasi puncak" }
     ],
     "location": "Jawa Barat, Indonesia (Area Budidaya Plantera House)",
     "type": "Greenhouse Rangka Galvanis Atap Polikarbonat/UV & Insect Net",
@@ -31,7 +31,7 @@
       "category": "Area Budidaya",
       "name": "Zona Budidaya Hidroponik & Meja Tanam",
       "locationInGreenhouse": "Area Utama Bagian Tengah Greenhouse",
-      "photo": "images/hydroponic-system.jpg",
+      "photo": "hydroponic-system.jpg",
       "shortDescription": "Area utama tempat penempatan instalasi meja tanam hidroponik dan bedeng budidaya sayuran daun serta herbal.",
       "functionDetail": "Menjadi pusat pertumbuhan tanaman dari fase pindah tanam hingga masa panen dalam lingkungan yang bersih dan tertata.",
       "usageDetail": "Meja tanam disusun sejajar dengan jalur akses selebar 1 meter agar memudahkan inspeksi harian, penyulaman, serta pembersihan saluran.",
@@ -45,7 +45,7 @@
       "category": "Instalasi Air & Nutrisi",
       "name": "Stasiun Tandon Air & Pencampuran Nutrisi",
       "locationInGreenhouse": "Sisi Barat Zona Utilitas",
-      "photo": "images/facility-control.jpg",
+      "photo": "facility-control.jpg",
       "shortDescription": "Unit penyimpanan air baku, pencampuran larutan nutrisi, dan distribusi aliran ke seluruh jalur tanam.",
       "functionDetail": "Menyediakan pasokan air bersih dan larutan nutrisi terukur yang disirkulasikan secara berkala ke jalur hidroponik.",
       "usageDetail": "Air baku disaring melalui filter sedimen sebelum masuk ke tandon nutrisi. Tim mengecek nilai EC/PPM dan pH secara rutin sebelum pompa mengalirkan larutan ke meja tanam.",
@@ -59,7 +59,7 @@
       "category": "Panel Kontrol",
       "name": "Panel Kontrol Irigasi & Pemantauan Lingkungan",
       "locationInGreenhouse": "Ruang Utilitas Pintu Masuk",
-      "photo": "images/innovation-after.jpg",
+      "photo": "innovation-after.jpg",
       "shortDescription": "Pusat pengaturan jadwal pompa irigasi, bukaan ventilasi atap, serta pembacaan sensor kondisi ruang.",
       "functionDetail": "Mengatur waktu nyala-mati pompa nutrisi, sistem ventilasi atap, dan menampilkan indikator suhu serta kelembapan ruang.",
       "usageDetail": "Operator memeriksa panel setiap pagi dan sore, menyesuaikan jadwal irigasi serta ventilasi sesuai fase pertumbuhan tanaman dan kondisi cuaca luar.",
@@ -73,7 +73,7 @@
       "category": "Area Penyimpanan & Persiapan",
       "name": "Area Penyemaian & Penyimpanan Peralatan",
       "locationInGreenhouse": "Sisi Timur Dekat Zona Akses",
-      "photo": "images/hero-greenhouse.jpg",
+      "photo": "hero-greenhouse.jpg",
       "shortDescription": "Ruang khusus untuk penyemaian benih awal, penyimpanan media tanam, serta perlengkapan perawatan harian.",
       "functionDetail": "Menjaga bahan baku semai (rockwool, benih, tray) tetap kering dan higienis sebelum dipindahkan ke jalur hidroponik utama.",
       "usageDetail": "Bibit disemai di rak khusus berpeneduh selama 10–14 hari hingga perakaran kuat sebelum pindah tanam ke zona budidaya.",
@@ -96,8 +96,8 @@
       "Mempermudah pemeliharaan harian, pembersihan saluran, dan panen"
     ],
     "photos": [
-      { "src": "images/hydroponic-system.jpg", "caption": "Jalur tanam hidroponik NFT di Plantera House" },
-      { "src": "images/facility-control.jpg", "caption": "Unit tandon nutrisi, manifold, dan kontrol aliran air" }
+      { "src": "hydroponic-system.jpg", "caption": "Jalur tanam hidroponik NFT di Plantera House" },
+      { "src": "facility-control.jpg", "caption": "Unit tandon nutrisi, manifold, dan kontrol aliran air" }
     ]
   },
   "conditions": [

@@ -23,14 +23,14 @@
     "highlight": "Growing the Future",
     "titleSuffix": "Through Greenhouse Innovation",
     "description": "Greenhouse modern tempat pertanian berpadu dengan inovasi. Temukan bagaimana Plantera House memadukan lingkungan tumbuh terkendali dengan rekonstruksi inovatif untuk membudidayakan tanaman berkualitas.",
-    "image": "images/hero-greenhouse.jpg",
+    "image": "hero-greenhouse.jpg",
     "primaryCtaLabel": "Explore Our Greenhouse",
     "secondaryCtaLabel": "Discover Our Innovation"
   },
   "welcome": {
     "title": "Welcome to Plantera House",
     "description": "Plantera House adalah greenhouse modern yang memadukan praktik pertanian, lingkungan tumbuh terkendali, dan inovasi teknis. Kami berfokus pada pengembangan dan penyempurnaan fasilitas greenhouse melalui rekonstruksi terencana serta sistem budidaya yang terukur.",
-    "image": "images/hydroponic-system.jpg",
+    "image": "hydroponic-system.jpg",
     "features": [
       {
         "icon": "🌿",
@@ -53,7 +53,7 @@
     "status": "PUBLISHED",
     "introTitle": "About Plantera House",
     "introText": "Kenali Plantera House lebih dekat—mulai dari latar belakang, fokus kegiatan, hingga arah pengembangan greenhouse dan budidaya tanaman.",
-    "mainPhoto": "images/hero-greenhouse.jpg",
+    "mainPhoto": "hero-greenhouse.jpg",
     "storyTitle": "Our Story",
     "backgroundStory": "Plantera House berawal dari gagasan untuk menghadirkan ruang budidaya tanaman yang lebih teratur, bersih, dan adaptif terhadap perubahan cuaca. Sejak tahun 2022, Plantera House menjalankan kegiatan yang berfokus pada budidaya tanaman hortikultura berbasis lingkungan terkendali dan pengujian sistem tanam hidroponik.\n\nDalam perkembangannya, Plantera House melakukan pembenahan menyeluruh pada infrastruktur serta tata kelola ruang tanam. Salah satu bagian pengembangan tersebut adalah proyek rekonstruksi struktur atap, sistem ventilasi, dan jalur irigasi greenhouse guna mengatasi suhu berlebih serta meningkatkan efisiensi sirkulasi air.\n\nSaat ini, Plantera House berfokus pada optimalisasi budidaya tanaman di dalam greenhouse modern dan terus mengembangkan pendekatan inovasi teknis untuk mendukung ketahanan dan kualitas hasil tanam secara berkelanjutan.",
     "storyMeta": {
@@ -62,9 +62,9 @@
       "founders": "Tim Pengembang Plantera House"
     },
     "storyPhotos": [
-      { "src": "images/innovation-before.jpg", "caption": "Dokumentasi kondisi awal greenhouse sebelum rekonstruksi" },
-      { "src": "images/innovation-after.jpg", "caption": "Perkembangan struktur greenhouse pasca rekonstruksi" },
-      { "src": "images/hydroponic-system.jpg", "caption": "Kondisi ruang budidaya Plantera House saat ini" }
+      { "src": "innovation-before.jpg", "caption": "Dokumentasi kondisi awal greenhouse sebelum rekonstruksi" },
+      { "src": "innovation-after.jpg", "caption": "Perkembangan struktur greenhouse pasca rekonstruksi" },
+      { "src": "hydroponic-system.jpg", "caption": "Kondisi ruang budidaya Plantera House saat ini" }
     ],
     "profileTitle": "Who We Are",
     "whoWeAre": "Unit usaha dan pusat budidaya hortikultura berbasis greenhouse modern yang berorientasi pada inovasi.",
@@ -91,7 +91,7 @@
       "title": "Pendirian & Pemulaian Kegiatan",
       "description": "Inisiasi Plantera House dan pembangunan unit greenhouse tahap awal untuk uji coba budidaya tanaman hortikultura.",
       "isPlan": false,
-      "photo": "images/innovation-before.jpg"
+      "photo": "innovation-before.jpg"
     },
     {
       "id": 2,
@@ -100,7 +100,7 @@
       "title": "Pengembangan Sistem Tanam",
       "description": "Penerapan instalasi hidroponik dasar, penataan meja tanam, serta pengorganisasian zona budidaya dan pengairan.",
       "isPlan": false,
-      "photo": "images/hydroponic-system.jpg"
+      "photo": "hydroponic-system.jpg"
     },
     {
       "id": 3,
@@ -109,7 +109,7 @@
       "title": "Rekonstruksi Struktur & Ventilasi",
       "description": "Pembaruan rangka atap, pemasangan plastik UV dan insect net, serta penataan ulang sirkulasi udara dan saluran nutrisi.",
       "isPlan": false,
-      "photo": "images/innovation-after.jpg"
+      "photo": "innovation-after.jpg"
     },
     {
       "id": 4,
@@ -118,7 +118,7 @@
       "title": "Pengembangan Inovasi Lingkungan",
       "description": "Integrasi panel kontrol pengairan, sistem monitoring suhu-kelembapan harian, dan optimalisasi efisiensi air tertutup.",
       "isPlan": false,
-      "photo": "images/facility-control.jpg"
+      "photo": "facility-control.jpg"
     },
     {
       "id": 5,
@@ -127,7 +127,7 @@
       "title": "Rencana Pengembangan Lanjutan",
       "description": "Rencana perluasan zona tanaman varietas baru serta penyempurnaan pencatatan data iklim mikro secara otomatis.",
       "isPlan": true,
-      "photo": "images/hero-greenhouse.jpg"
+      "photo": "hero-greenhouse.jpg"
     }
   ],
   "nav": {
